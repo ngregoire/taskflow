@@ -1,6 +1,6 @@
 # taskflow
 
-Petit gestionnaire de tâches (API JSON, Express).
+Gestionnaire simple et efficace de tâches (API JSON, Express).
 
 ```bash
 npm install
